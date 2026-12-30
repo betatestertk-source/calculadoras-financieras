@@ -1,0 +1,21 @@
+:root{color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#f2f2f2;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;padding:20px 12px}
+main{max-width:400px;margin:auto}
+#pantalla{text-align:right;padding:10px 6px;border-bottom:2px solid #d8b25a}
+#estado{font-size:13px;color:#aaa;min-height:36px}
+#valor{font-size:40px;overflow-x:auto;white-space:nowrap}
+.fila{display:grid;gap:6px;margin-top:6px}
+.c5{grid-template-columns:repeat(5,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+button{font:inherit;font-size:17px;min-height:48px;border:0;border-radius:8px;background:#242424;color:#f2f2f2;cursor:pointer}
+button:active{filter:brightness(1.6)}
+button:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.tvm{background:#d8b25a;color:#000;font-weight:600}
+.fin{font-size:14px;color:#d8b25a;border:1px solid #5a4a26;background:#000}
+.op{background:#3a3a3a}
+.on{background:#f2f2f2;color:#000}
+#registros{display:grid;grid-template-columns:repeat(5,1fr);font-size:11px;color:#aaa;text-align:center;margin-top:8px;overflow-wrap:anywhere}
+#tabla{margin-top:14px;max-height:320px;overflow:auto;font-size:13px}
+table{width:100%;border-collapse:collapse;text-align:right}
+td,th{padding:5px 4px;border-bottom:1px solid #222}
+details{margin-top:14px;font-size:14px;color:#aaa;line-height:1.5}

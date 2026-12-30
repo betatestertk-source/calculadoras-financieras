@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora financiera</title>
+<meta name="claude:search" content="Calculadora financiera en español sobre fondo negro. Calcula valor actual, valor futuro, pagos, interés, plazos, VAN, TIR y tabla de amortización, además de operaciones básicas. Sirve para préstamos, hipotecas e inversiones.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<div id="pantalla" aria-live="polite"><div id="estado"></div><div id="valor">0</div></div>
+<div id="registros"></div>
+<div class="fila c5" id="tvm"></div>
+<div class="fila c5">
+<button class="fin" data-a="cpt">CPT</button><button class="fin" data-a="py">P/A</button><button class="fin" data-a="bgn">INI/FIN</button><button class="fin" data-a="amort">AMORT</button><button class="fin" data-a="reset">Borrar todo</button>
+</div>
+<div class="fila c4">
+<button class="fin" data-a="cf">Flujo +</button><button class="fin" data-a="van">VAN</button><button class="fin" data-a="tir">TIR</button><button class="fin" data-a="cfx">Borrar flujos</button>
+</div>
+<div class="fila c4" id="teclas"></div>
+<div id="tabla"></div>
+<details><summary>Cómo se usa</summary>
+<p>Escribe un número y pulsa N (periodos), I/A (interés anual en %), VA (valor actual), PAGO o VF (valor futuro) para guardarlo. Pulsa CPT y después la tecla que quieres calcular.</p>
+<p>El dinero que recibes es positivo y el que pagas, negativo (tecla ±). P/A son los pagos por año.</p>
+<p>Ejemplo de préstamo: 12 P/A, 240 N, 3 I/A, 150000 VA, 0 VF, CPT PAGO.</p>
+<p>VAN y TIR: introduce cada flujo y pulsa «Flujo +», empezando por la inversión inicial (negativa). El VAN usa I/A dividido entre P/A; la TIR se muestra anualizada (nominal).</p>
+</details>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
